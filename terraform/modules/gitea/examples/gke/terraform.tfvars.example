@@ -1,0 +1,15 @@
+# GCP Configuration
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# GKE Configuration
+cluster_name = "gitea-cluster"
+node_count   = 3
+machine_type = "e2-standard-4"
+
+# Gitea Configuration
+gitea_hostname = "gitea.yourdomain.com"
+
+# Security Configuration - CHANGE THESE PASSWORDS
+postgres_password     = "CHANGE-ME-postgres-password"
+gitea_admin_password = "CHANGE-ME-admin-password"

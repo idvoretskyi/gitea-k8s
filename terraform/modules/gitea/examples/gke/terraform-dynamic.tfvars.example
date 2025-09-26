@@ -1,0 +1,16 @@
+# Minimal Configuration - Everything else is auto-detected!
+# This file contains only the required secrets that cannot be auto-detected
+
+# Required: PostgreSQL password (for production deployment)
+postgres_password     = "CHANGE-ME-strong-postgres-password"
+
+# Required: Gitea admin password
+gitea_admin_password = "CHANGE-ME-strong-admin-password"
+
+# Optional overrides (uncomment to override auto-detection):
+# project_id    = "my-specific-project"     # Overrides gcloud config
+# region        = "us-west1"               # Overrides gcloud config
+# zone          = "us-west1-a"             # Overrides region default
+# environment   = "staging"                # Default: "dev"
+# cluster_name  = "my-custom-cluster"      # Overrides auto-generated name
+# gitea_hostname = "gitea.mydomain.com"    # Overrides auto-generated name

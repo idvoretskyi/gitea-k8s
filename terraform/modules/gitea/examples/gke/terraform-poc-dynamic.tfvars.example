@@ -1,0 +1,18 @@
+# Ultra-Minimal PoC Configuration
+# Everything is auto-detected from your gcloud CLI configuration!
+# No secrets needed - uses demo credentials for PoC
+
+# Optional: Uncomment to override auto-detection
+# project_id = "my-project"        # Uses: gcloud config get project
+# region     = "us-central1"       # Uses: gcloud config get compute/region
+# zone       = "us-central1-a"     # Uses: gcloud config get compute/zone
+
+# Optional: Environment and cluster naming
+# environment = "demo"             # Default: "poc"
+# cluster_name = "my-gitea"        # Default: auto-generated
+
+# Optional: Enable external access (adds ~$18/month for LoadBalancer)
+# enable_ingress = true            # Default: false (use port-forward)
+
+# Note: This PoC version uses demo password "poc-password-123"
+# Perfect for local development and testing!
